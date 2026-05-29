@@ -29,8 +29,7 @@ app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
 app.config["SESSION_COOKIE_SECURE"] = False  # Set True in HTTPS/production
 
 # Enable CORS for frontend requests
-CORS(app, supports_credentials=True, origins=["http://localhost:5173", "http://localhost:3000", "http://127.0.0.1:5173"])
-
+CORS(app)
 # Register Authentication Blueprint
 app.register_blueprint(auth_bp, url_prefix="/api")
 
