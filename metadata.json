@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Resume & Job Match Checker",
+  "description": "Compares resumes with job descriptions to provide match percentage, missing skills, and improvement suggestions using NLP and simple reinforcement learning.",
+  "requestFramePermissions": []
+}
